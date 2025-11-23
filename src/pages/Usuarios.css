@@ -1,0 +1,154 @@
+.usuarios-container {
+  padding: 40px 20px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.usuarios-header {
+  text-align: center;
+  margin-bottom: 40px;
+  color: white;
+}
+
+.usuarios-header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 8px;
+}
+
+.table-container {
+  background: white;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  overflow-x: auto;
+}
+
+.usuarios-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.usuarios-table thead {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.usuarios-table th {
+  padding: 16px;
+  text-align: left;
+  font-weight: 600;
+}
+
+.usuarios-table td {
+  padding: 16px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.usuarios-table tbody tr:hover {
+  background: #f8f9fa;
+}
+
+.badge {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.badge.admin {
+  background: #ffeaa7;
+  color: #d63031;
+}
+
+.badge.user {
+  background: #dfe6e9;
+  color: #2d3436;
+}
+
+.badge.active {
+  background: #d4edda;
+  color: #155724;
+}
+
+.badge.inactive {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.btn-edit,
+.btn-delete,
+.btn-save,
+.btn-cancel {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: all 0.2s;
+}
+
+.btn-edit {
+  background: #74b9ff;
+}
+
+.btn-edit:hover {
+  background: #0984e3;
+  transform: scale(1.1);
+}
+
+.btn-delete {
+  background: #ff7675;
+}
+
+.btn-delete:hover {
+  background: #d63031;
+  transform: scale(1.1);
+}
+
+.btn-save {
+  background: #55efc4;
+  color: #00b894;
+}
+
+.btn-save:hover {
+  background: #00b894;
+  color: white;
+}
+
+.btn-cancel {
+  background: #dfe6e9;
+}
+
+.btn-cancel:hover {
+  background: #b2bec3;
+}
+
+.input-edit {
+  padding: 6px 10px;
+  border: 2px solid #667eea;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  width: 100%;
+}
+
+.input-edit:focus {
+  outline: none;
+  border-color: #764ba2;
+}
+
+@media (max-width: 768px) {
+  .usuarios-table {
+    font-size: 0.85rem;
+  }
+
+  .usuarios-table th,
+  .usuarios-table td {
+    padding: 10px 8px;
+  }
+}
